@@ -48,12 +48,9 @@ Ensure you have the following installed:
 
 ## Note
 ### The dataset is read from the local iris.csv file.
-###The classifier uses sepal.length and petal.length as features.
-###Enter both measurements as numbers separated by a comma, for example 5.1,1.8.
-###Choose a positive integer k no larger than the number of training samples.
-
-##License
-###This project is intended for educational use as part of the Artificial Intelligence Design course. See the MIT License for the referenced license terms; the repository must include an appropriate LICENSE file to formally declare that license.
+The classifier uses sepal.length and petal.length as features.
+Enter both measurements as numbers separated by a comma, for example 5.1,1.8.
+Choose a positive integer k no larger than the number of training samples.
 
 ##Author
 ###developed by 유경민
