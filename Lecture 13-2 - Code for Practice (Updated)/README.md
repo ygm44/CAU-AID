@@ -52,8 +52,8 @@ The classifier uses sepal.length and petal.length as features.
 Enter both measurements as numbers separated by a comma, for example 5.1,1.8.
 Choose a positive integer k no larger than the number of training samples.
 
-##Author
-###developed by 유경민
+## Author
+### developed by 유경민
 ```
 
 
